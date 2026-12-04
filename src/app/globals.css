@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+:root {
+  --sand-ivory: #faf3e8;
+  --sand-warm: #f3e4cf;
+  --coral-vibrant: #f25f5c;
+  --coral-deep: #d62839;
+  --sunset-amber: #f77f00;
+  --gold-champagne: #f6c453;
+  --gold-deep: #b6831b;
+  --turquoise-lagoon: #0d9488;
+  --emerald-canopy: #063b36;
+  --night-cove: #041c21;
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+  --font-script: "Great Vibes", "Brush Script MT", "Segoe Script", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  background-color: var(--sand-ivory);
+}
+
+body {
+  background:
+    radial-gradient(ellipse 80% 50% at 15% 8%, rgba(251, 146, 60, 0.22) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 45% at 88% 12%, rgba(242, 95, 92, 0.2) 0%, transparent 65%),
+    radial-gradient(ellipse 75% 50% at 50% 48%, rgba(13, 148, 136, 0.08) 0%, transparent 70%),
+    linear-gradient(180deg, #fff8ef 0%, #faebd9 26%, #f8ede3 52%, #eef7f6 78%, #072226 100%);
+  color: #0b2d29;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Editorial Tropical Gradient Ink */
+.text-tropical-gradient {
+  background: linear-gradient(
+    120deg,
+    #063b36 0%,
+    #d62839 30%,
+    #e85d04 56%,
+    #b6831b 78%,
+    #0b525b 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerFlow 9s ease-in-out infinite;
+}
+
+/* Luminous Champagne Sunset Ink for Dark Scenes */
+.text-sunset-gold {
+  background: linear-gradient(
+    115deg,
+    #fffdf4 0%,
+    #fde68a 24%,
+    #ff8577 52%,
+    #fcbf49 78%,
+    #fff8db 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerFlow 8s ease-in-out infinite;
+}
+
+/* Tactile Linen Stationery Surface */
+.linen-surface {
+  background:
+    radial-gradient(circle at top right, rgba(252, 191, 73, 0.14), transparent 55%),
+    linear-gradient(160deg, rgba(255, 252, 246, 0.96) 0%, rgba(250, 240, 226, 0.94) 100%);
+  border: 1px solid rgba(182, 131, 27, 0.28);
+  box-shadow:
+    0 24px 60px rgba(6, 59, 54, 0.1),
+    0 6px 18px rgba(214, 40, 57, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Deep Lagoon Obsidian Glass for Night / Stage Scenes */
+.lagoon-obsidian {
+  background: linear-gradient(
+    155deg,
+    rgba(6, 42, 46, 0.86) 0%,
+    rgba(11, 28, 39, 0.88) 100%
+  );
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(246, 196, 83, 0.34);
+  box-shadow:
+    0 28px 75px rgba(2, 18, 22, 0.55),
+    inset 0 1px 0 rgba(255, 248, 220, 0.16);
+}
+
+/* Teak Wood Grain Texture */
+.teak-wood {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(69, 26, 3, 0.12) 0px,
+      rgba(69, 26, 3, 0.12) 2px,
+      transparent 2px,
+      transparent 38px
+    ),
+    linear-gradient(180deg, #9c5221 0%, #7c3a13 52%, #552309 100%);
+}
+
+/* Sleek Champagne Pill */
+.champagne-pill {
+  background: rgba(255, 251, 244, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(182, 131, 27, 0.3);
+  box-shadow: 0 10px 28px rgba(6, 59, 54, 0.1);
+}
+
+/* 3D Utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Neon Marquee Glow */
+.neon-sign-text {
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.95),
+    0 0 18px rgba(242, 95, 92, 0.95),
+    0 0 40px rgba(247, 127, 0, 0.85),
+    0 0 70px rgba(252, 191, 73, 0.65);
+}
+
+.neon-turquoise-text {
+  text-shadow:
+    0 0 8px rgba(255, 255, 255, 0.9),
+    0 0 20px rgba(45, 212, 191, 0.95),
+    0 0 40px rgba(13, 148, 136, 0.8);
+}
+
+@keyframes shimmerFlow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes candleFlicker {
+  0%, 100% {
+    transform: translateX(-50%) scale(1) rotate(-2deg);
+    opacity: 0.96;
+  }
+  25% {
+    transform: translateX(-50%) scale(1.07, 0.94) rotate(2.5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(-50%) scale(0.94, 1.09) rotate(-1.5deg);
+    opacity: 0.92;
+  }
+  75% {
+    transform: translateX(-50%) scale(1.05, 0.97) rotate(3deg);
+    opacity: 1;
+  }
+}
+
+@keyframes waveDrift {
+  0%, 100% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(-2%) translateY(4px);
+  }
+}
+
+@keyframes neonPulse {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.84;
+  }
+}
+
+.animate-candle-flame {
+  animation: candleFlicker 1.3s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-wave-drift {
+  animation: waveDrift 8s ease-in-out infinite;
+}
+
+.animate-neon-pulse {
+  animation: neonPulse 6s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .text-tropical-gradient,
+  .text-sunset-gold,
+  .animate-candle-flame,
+  .animate-wave-drift,
+  .animate-neon-pulse {
+    animation: none !important;
+  }
+}

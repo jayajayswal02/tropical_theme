@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="m2sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04191e"/><stop offset="50%" stop-color="#0b3b44"/><stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <filter id="m2g"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#m2sky)"/>
+  <g fill="#fef9c3" opacity="0.85"><circle cx="88" cy="70" r="2.2"/><circle cx="215" cy="48" r="2.5"/><circle cx="360" cy="86" r="2"/><circle cx="540" cy="58" r="2.5"/><circle cx="685" cy="82" r="2"/><circle cx="745" cy="148" r="2"/></g>
+  <rect x="0" y="382" width="800" height="218" fill="#0d9488" opacity="0.42"/>
+  <g transform="translate(175,168)"><circle r="52" fill="#f77f00" opacity="0.38" filter="url(#m2g)"/><path d="M-24 -30 Q0 -44 24 -30 L18 24 Q0 30 -18 24 Z" fill="#f77f00"/><ellipse cx="0" cy="18" rx="12" ry="7" fill="#fef08a"/></g>
+  <g transform="translate(405,118) scale(1.25)"><circle r="58" fill="#fcbf49" opacity="0.45" filter="url(#m2g)"/><path d="M-24 -30 Q0 -44 24 -30 L18 24 Q0 30 -18 24 Z" fill="#f59e0b"/><ellipse cx="0" cy="18" rx="12" ry="7" fill="#ffffff"/></g>
+  <g transform="translate(615,196) scale(0.95)"><circle r="50" fill="#f25f5c" opacity="0.38" filter="url(#m2g)"/><path d="M-24 -30 Q0 -44 24 -30 L18 24 Q0 30 -18 24 Z" fill="#f25f5c"/><ellipse cx="0" cy="18" rx="12" ry="7" fill="#fef08a"/></g>
+  <ellipse cx="405" cy="452" rx="44" ry="9" fill="#fde047" opacity="0.55" filter="url(#m2g)"/>
+  <ellipse cx="175" cy="472" rx="30" ry="7" fill="#f77f00" opacity="0.45"/>
+  <ellipse cx="615" cy="466" rx="28" ry="7" fill="#f25f5c" opacity="0.45"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="m5sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b3b44"/><stop offset="48%" stop-color="#d62839"/><stop offset="85%" stop-color="#f77f00"/><stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <filter id="m5g"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#m5sky)"/>
+  <rect x="0" y="360" width="800" height="120" fill="#0d9488" opacity="0.72"/>
+  <polygon points="180,600 330,395 470,395 620,600" fill="#5c2c0c"/>
+  <polygon points="210,600 342,402 458,402 590,600" fill="#7c3a13"/>
+  <rect x="275" y="210" width="14" height="260" fill="#3a1905"/>
+  <rect x="510" y="210" width="14" height="260" fill="#3a1905"/>
+  <path d="M282 225 Q400 275 517 225" stroke="#fef08a" stroke-width="2.5"/>
+  <path d="M0 175 Q140 235 282 225" stroke="#fef08a" stroke-width="2.5"/>
+  <path d="M517 225 Q660 235 800 175" stroke="#fef08a" stroke-width="2.5"/>
+  <g fill="#fffbeb" filter="url(#m5g)"><circle cx="330" cy="242" r="9"/><circle cx="400" cy="252" r="10"/><circle cx="470" cy="242" r="9"/><circle cx="105" cy="212" r="8"/><circle cx="195" cy="226" r="8"/><circle cx="605" cy="226" r="8"/><circle cx="695" cy="212" r="8"/></g>
+</svg>

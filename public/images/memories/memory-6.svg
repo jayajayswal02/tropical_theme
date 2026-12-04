@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="m6sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#041c21"/><stop offset="55%" stop-color="#0d1b2a"/><stop offset="100%" stop-color="#0b525b"/>
+    </linearGradient>
+    <filter id="m6g"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#m6sky)"/>
+  <g stroke="#fde047" stroke-width="3.5" stroke-linecap="round" transform="translate(270,185)">
+    <line x1="0" y1="-88" x2="0" y2="-20"/><line x1="0" y1="20" x2="0" y2="88"/><line x1="-88" y1="0" x2="-20" y2="0"/><line x1="20" y1="0" x2="88" y2="0"/>
+    <line x1="-62" y1="-62" x2="-15" y2="-15"/><line x1="15" y1="15" x2="62" y2="62"/><line x1="62" y1="-62" x2="15" y2="-15"/><line x1="-15" y1="15" x2="-62" y2="62"/>
+    <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="none"/>
+  </g>
+  <g stroke="#f25f5c" stroke-width="3.5" stroke-linecap="round" transform="translate(540,148) scale(1.15)">
+    <line x1="0" y1="-82" x2="0" y2="-18"/><line x1="0" y1="18" x2="0" y2="82"/><line x1="-82" y1="0" x2="-18" y2="0"/><line x1="18" y1="0" x2="82" y2="0"/>
+    <line x1="-58" y1="-58" x2="-14" y2="-14"/><line x1="14" y1="14" x2="58" y2="58"/><line x1="58" y1="-58" x2="14" y2="-14"/><line x1="-14" y1="14" x2="-58" y2="58"/>
+    <circle cx="0" cy="0" r="11" fill="#fef08a" stroke="none"/>
+  </g>
+  <rect x="0" y="396" width="800" height="204" fill="#0d9488" opacity="0.38"/>
+  <ellipse cx="270" cy="468" rx="80" ry="12" fill="#fde047" opacity="0.55" filter="url(#m6g)"/>
+  <ellipse cx="540" cy="458" rx="88" ry="12" fill="#f25f5c" opacity="0.55" filter="url(#m6g)"/>
+  <path d="M0 532 Q400 502 800 536 L800 600 L0 600 Z" fill="#041c21" opacity="0.72"/>
+</svg>

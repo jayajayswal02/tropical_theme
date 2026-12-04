@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none">
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d1135"/>
+      <stop offset="28%" stop-color="#8b1e4b"/>
+      <stop offset="58%" stop-color="#f25f5c"/>
+      <stop offset="82%" stop-color="#fcbf49"/>
+      <stop offset="100%" stop-color="#fff3b0"/>
+    </linearGradient>
+    <radialGradient id="hsun" cx="50%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="24%" stop-color="#fef08a"/>
+      <stop offset="56%" stop-color="#fb923c" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#f25f5c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f77f00" stop-opacity="0.68"/>
+      <stop offset="32%" stop-color="#0d9488"/>
+      <stop offset="72%" stop-color="#0b525b"/>
+      <stop offset="100%" stop-color="#042623"/>
+    </linearGradient>
+    <linearGradient id="hsand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5d5a3"/>
+      <stop offset="60%" stop-color="#deb376"/>
+      <stop offset="100%" stop-color="#b98341"/>
+    </linearGradient>
+    <filter id="hglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="700" fill="url(#hsky)"/>
+  <circle cx="450" cy="340" r="280" fill="url(#hsun)"/>
+  <circle cx="450" cy="328" r="68" fill="#fffdf4" filter="url(#hglow)"/>
+  <!-- Volumetric Clouds -->
+  <ellipse cx="195" cy="185" rx="180" ry="28" fill="#ff9e8a" opacity="0.34"/>
+  <ellipse cx="695" cy="155" rx="190" ry="32" fill="#ffd199" opacity="0.3"/>
+  <ellipse cx="470" cy="115" rx="140" ry="22" fill="#fde68a" opacity="0.25"/>
+  <!-- Ocean & Sun Shimmer -->
+  <rect x="0" y="378" width="900" height="202" fill="url(#hocean)"/>
+  <g fill="#fef08a" filter="url(#hglow)">
+    <ellipse cx="450" cy="402" rx="115" ry="11" opacity="0.65"/>
+    <ellipse cx="450" cy="428" rx="86" ry="8" opacity="0.52"/>
+    <ellipse cx="450" cy="456" rx="60" ry="6" opacity="0.4"/>
+    <ellipse cx="450" cy="486" rx="38" ry="4.5" opacity="0.32"/>
+  </g>
+  <!-- Shore Foam & Warm Sand -->
+  <path d="M0 538 Q220 510 450 534 T900 526 L900 700 L0 700 Z" fill="url(#hsand)"/>
+  <path d="M0 538 Q220 510 450 534 T900 526" stroke="#fff8e7" stroke-width="5" opacity="0.72"/>
+  <!-- Palm Canopy Silhouettes -->
+  <g fill="#042623" opacity="0.94">
+    <path d="M-20 700 Q40 460 110 210 L132 216 Q72 465 32 700 Z"/>
+    <path d="M114 214 Q20 158 -42 218 Q36 194 114 214 Z"/>
+    <path d="M114 214 Q56 96 -16 120 Q58 144 114 214 Z"/>
+    <path d="M114 214 Q165 92 274 134 Q188 152 114 214 Z"/>
+    <path d="M114 214 Q215 178 292 252 Q196 216 114 214 Z"/>
+    <path d="M920 700 Q860 455 788 205 L766 211 Q828 458 868 700 Z"/>
+    <path d="M782 209 Q878 154 942 214 Q864 190 782 209 Z"/>
+    <path d="M782 209 Q840 94 914 118 Q840 142 782 209 Z"/>
+    <path d="M782 209 Q730 90 622 132 Q710 150 782 209 Z"/>
+    <path d="M782 209 Q682 174 606 248 Q702 212 782 209 Z"/>
+  </g>
+  <!-- Fairy Light Canopy -->
+  <path d="M96 226 Q450 318 802 218" stroke="#fde68a" stroke-width="2" opacity="0.8"/>
+  <g filter="url(#hglow)" fill="#fffbeb">
+    <circle cx="170" cy="248" r="5.5"/><circle cx="262" cy="268" r="6"/><circle cx="355" cy="280" r="5.5"/>
+    <circle cx="450" cy="285" r="7"/><circle cx="545" cy="279" r="5.5"/><circle cx="640" cy="264" r="6"/><circle cx="732" cy="242" r="5.5"/>
+  </g>
+  <!-- Foreground Woven Flower Lei & Champagne Ribbon -->
+  <g transform="translate(270,582)">
+    <path d="M-20 35 Q180 65 380 28" stroke="#f6c453" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+    <g transform="translate(75,18)">
+      <circle cx="-18" cy="-8" r="22" fill="#e63946"/><circle cx="18" cy="-8" r="22" fill="#f25f5c"/>
+      <circle cx="-12" cy="16" r="20" fill="#e63946"/><circle cx="14" cy="16" r="20" fill="#f25f5c"/>
+      <circle cx="0" cy="-22" r="20" fill="#ff7e67"/><circle cx="0" cy="0" r="8" fill="#fde047"/>
+    </g>
+    <g transform="translate(185,12)">
+      <circle cx="-14" cy="-6" r="17" fill="#fffdf7"/><circle cx="14" cy="-6" r="17" fill="#fffdf7"/>
+      <circle cx="-10" cy="12" r="16" fill="#fef3c7"/><circle cx="10" cy="12" r="16" fill="#fef3c7"/>
+      <circle cx="0" cy="-16" r="16" fill="#ffffff"/><circle cx="0" cy="0" r="7" fill="#f59e0b"/>
+    </g>
+    <g transform="translate(295,18)">
+      <circle cx="-18" cy="-8" r="22" fill="#f77f00"/><circle cx="18" cy="-8" r="22" fill="#fcbf49"/>
+      <circle cx="-12" cy="16" r="20" fill="#f25f5c"/><circle cx="14" cy="16" r="20" fill="#f77f00"/>
+      <circle cx="0" cy="-22" r="20" fill="#fcbf49"/><circle cx="0" cy="0" r="8" fill="#fffbeb"/>
+    </g>
+  </g>
+</svg>

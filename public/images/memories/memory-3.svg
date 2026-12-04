@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="m3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff3e4"/><stop offset="50%" stop-color="#ffd6cc"/><stop offset="100%" stop-color="#b2f5ea"/>
+    </linearGradient>
+    <radialGradient id="hib" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe5ec"/><stop offset="42%" stop-color="#f25f5c"/><stop offset="100%" stop-color="#b51734"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#m3bg)"/>
+  <g fill="#064e3b" opacity="0.88">
+    <path d="M75 490 Q180 250 365 215 Q280 390 120 520 Z"/>
+    <path d="M725 495 Q605 250 428 215 Q520 395 685 522 Z"/>
+    <path d="M400 565 Q376 345 400 175 Q444 345 400 565 Z" fill="#047857"/>
+  </g>
+  <g transform="translate(400,295)">
+    <circle cx="-68" cy="-35" r="78" fill="url(#hib)"/><circle cx="68" cy="-35" r="78" fill="url(#hib)"/>
+    <circle cx="-48" cy="64" r="74" fill="url(#hib)"/><circle cx="48" cy="64" r="74" fill="url(#hib)"/>
+    <circle cx="0" cy="-84" r="76" fill="url(#hib)"/><circle cx="0" cy="0" r="24" fill="#fde047"/>
+    <path d="M0 0 L48 -46" stroke="#fef08a" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="50" cy="-48" r="8" fill="#f59e0b"/>
+  </g>
+  <g transform="translate(188,225) scale(0.72)"><circle cx="-36" cy="-18" r="42" fill="#fffdf7"/><circle cx="36" cy="-18" r="42" fill="#fffdf7"/><circle cx="-24" cy="34" r="40" fill="#fef3c7"/><circle cx="24" cy="34" r="40" fill="#fef3c7"/><circle cx="0" cy="-42" r="40" fill="#ffffff"/><circle cx="0" cy="0" r="18" fill="#fcbf49"/></g>
+  <g transform="translate(612,360) scale(0.76)"><circle cx="-36" cy="-18" r="42" fill="#fffdf7"/><circle cx="36" cy="-18" r="42" fill="#fffdf7"/><circle cx="-24" cy="34" r="40" fill="#fef3c7"/><circle cx="24" cy="34" r="40" fill="#fef3c7"/><circle cx="0" cy="-42" r="40" fill="#ffffff"/><circle cx="0" cy="0" r="18" fill="#fcbf49"/></g>
+</svg>

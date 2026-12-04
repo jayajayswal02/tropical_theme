@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="m1sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#240b36"/><stop offset="42%" stop-color="#c31432"/>
+      <stop offset="76%" stop-color="#f77f00"/><stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <filter id="m1glow"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#m1sky)"/>
+  <circle cx="400" cy="300" r="95" fill="#fef08a" opacity="0.55" filter="url(#m1glow)"/>
+  <circle cx="400" cy="300" r="64" fill="#fffbeb"/>
+  <rect x="0" y="335" width="800" height="145" fill="#0b525b" opacity="0.78"/>
+  <ellipse cx="400" cy="360" rx="120" ry="10" fill="#fde047" opacity="0.6"/>
+  <path d="M0 462 Q260 434 520 464 T800 452 L800 600 L0 600 Z" fill="#e5be86"/>
+  <ellipse cx="400" cy="528" rx="135" ry="30" fill="#f77f00" opacity="0.38" filter="url(#m1glow)"/>
+  <path d="M360 530 L440 506 M360 506 L440 530" stroke="#5c2c0c" stroke-width="14" stroke-linecap="round"/>
+  <path d="M400 434 C430 472 436 508 400 518 C364 508 370 472 400 434 Z" fill="#f77f00"/>
+  <path d="M400 455 C418 480 422 504 400 512 C378 504 382 480 400 455 Z" fill="#fde047"/>
+  <rect x="195" y="502" width="104" height="46" rx="18" fill="#f25f5c" transform="rotate(-7 245 525)"/>
+  <rect x="502" y="502" width="104" height="46" rx="18" fill="#0d9488" transform="rotate(7 554 525)"/>
+  <path d="M0 112 Q400 220 800 105" stroke="#fde68a" stroke-width="2.2"/>
+  <g fill="#fffbeb"><circle cx="95" cy="138" r="8"/><circle cx="205" cy="162" r="8"/><circle cx="305" cy="176" r="8"/><circle cx="400" cy="180" r="9"/><circle cx="505" cy="175" r="8"/><circle cx="615" cy="158" r="8"/><circle cx="718" cy="130" r="8"/></g>
+</svg>
